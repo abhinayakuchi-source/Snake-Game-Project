@@ -1,17 +1,18 @@
+```markdown
 # 🐍 Snake Game
 
 ### Classic Snake Game Using Python & Pygame
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Pygame-Game_Development-00A86B?style=for-the-badge](https://img.shields.io/badge/Pygame-Game_Development-00A86B?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Project-2D_Game-8E44AD?style=for-the-badge](https://img.shields.io/badge/Project-2D_Game-8E44AD?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-success?style=for-the-badge](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)"/>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Pygame-Game_Development-00A86B?style=for-the-badge" alt="Pygame"/>
+  <img src="https://img.shields.io/badge/Project-2D_Game-8E44AD?style=for-the-badge" alt="2D Game"/>
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" alt="Completed"/>
+</p>
 
-\<p align="center">
-&#x20; \<strong>Move • Collect • Grow • Survive\</strong>
-\</p>
+<p align="center">
+  <strong>Move • Collect • Grow • Survive</strong>
+</p>
 
 A classic Snake Game developed using Python and Pygame. Control the snake, collect food items, increase your score, and avoid colliding with the walls or your own body. This project demonstrates fundamental Python programming concepts, game development logic, keyboard event handling, and graphical rendering.
 
@@ -19,11 +20,9 @@ A classic Snake Game developed using Python and Pygame. Control the snake, colle
 
 The Snake Game is a 2D arcade-style game where the player controls a continuously moving snake inside a game window.
 
-The main objective is to collect the red food items appearing randomly on the screen. Every time the snake collects food, its length increases and the player's score goes up.
+The main objective is to collect red food items appearing randomly on the screen. Every time the snake collects food, its length increases and the player's score goes up.
 
 The game continues until the snake hits the screen boundary or collides with its own body.
-
-This project was developed using **Python and Pygame**, a Python library for creating 2D games and multimedia applications.
 
 ## ✨ Key Features
 
@@ -33,50 +32,45 @@ This project was developed using **Python and Pygame**, a Python library for cre
 - 📏 **Snake Growth:** The snake becomes longer after collecting food.
 - 🚧 **Wall Collision Detection:** The game ends when the snake hits the screen boundary.
 - 💥 **Self-Collision Detection:** The game ends when the snake runs into its own body.
-- 🎮 **Real-Time Gameplay:** Smooth, continuous movement using the Pygame game loop.
+- 🎮 **Real-Time Gameplay:** Continuous movement using the Pygame game loop.
 - 🎨 **Simple Graphics:** Black background, green snake, red food, and white score display.
 
 ## 🖥️ Game Preview
 
-The game window includes:
-
-| Game Element       | Description                 |
-| ------------------ | --------------------------- |
-| 🟩 Green Snake     | Player-controlled character |
-| 🟥 Red Food        | Collectible item            |
-| ⬛ Black Background | Main game area              |
-| ⬜ White Text       | Displays the current score  |
-
-### Gameplay Screenshots
-
+| Game Element | Description |
+|---|---|
+| 🟩 Green Snake | Player-controlled character |
+| 🟥 Red Food | Collectible item |
+| ⬛ Black Background | Main game area |
+| ⬜ White Text | Displays the current score |
 
 ## 🕹️ Game Controls
 
-| Keyboard Key   | Action                  |
-| -------------- | ----------------------- |
-| ⬆️ Up Arrow    | Move the snake upward   |
-| ⬇️ Down Arrow  | Move the snake downward |
-| ⬅️ Left Arrow  | Move the snake left     |
-| ➡️ Right Arrow | Move the snake right    |
+| Keyboard Key | Action |
+|---|---|
+| ⬆️ Up Arrow | Move the snake upward |
+| ⬇️ Down Arrow | Move the snake downward |
+| ⬅️ Left Arrow | Move the snake left |
+| ➡️ Right Arrow | Move the snake right |
 
 **Objective:** Collect as much food as possible, increase your score, and avoid collisions.
 
 ## ⚙️ Game Configuration
 
-| Parameter            |      Value | Description                              |
-| -------------------- | ---------: | ---------------------------------------- |
-| Screen Width         | 800 pixels | Game window width                        |
-| Screen Height        | 600 pixels | Game window height                       |
-| Block Size           |  20 pixels | Size of each snake segment and food item |
-| Snake Speed          |     10 FPS | Game loop frame rate                     |
-| Initial Snake Length |   3 blocks | Starting snake size                      |
-| Initial Score        |          0 | Starting player score                    |
+| Parameter | Value | Description |
+|---|---:|---|
+| Screen Width | 800 pixels | Game window width |
+| Screen Height | 600 pixels | Game window height |
+| Block Size | 20 pixels | Size of each snake segment and food item |
+| Snake Speed | 10 FPS | Game loop frame rate |
+| Initial Snake Length | 3 blocks | Starting snake size |
+| Initial Score | 0 | Starting player score |
 
 ## 🧠 Game Logic & Implementation
 
 The game is implemented using Python functions and the Pygame library.
 
-### 1. Initialize Pygame
+### 1. Pygame Initialization
 
 The `pygame.init()` function initializes the Pygame modules required for running the game.
 
@@ -148,7 +142,7 @@ If a collision occurs, the game stops.
 
 ### 8. Score Display
 
-The current score is displayed in the top-left corner of the game window using the Pygame font rendering functionality.
+The current score is displayed in the top-left corner of the game window using Pygame font rendering.
 
 ### 9. Game Loop
 
@@ -168,78 +162,72 @@ The main game loop continuously performs the following operations:
 ## 🔄 Game Execution Workflow
 
 ```text
-             START GAME
-                 |
-                 ▼
-          Initialize Pygame
-                 |
-                 ▼
-          Create Game Window
-                 |
-                 ▼
-          Initialize Snake
-                 |
-                 ▼
-           Generate Food
-                 |
-                 ▼
-           Start Game Loop
-                 |
-                 ▼
+              START GAME
+                  |
+                  ▼
+           Initialize Pygame
+                  |
+                  ▼
+           Create Game Window
+                  |
+                  ▼
+           Initialize Snake
+                  |
+                  ▼
+            Generate Food
+                  |
+                  ▼
+            Start Game Loop
+                  |
+                  ▼
          Capture Keyboard Input
-                 |
-                 ▼
-          Move the Snake
-                 |
-                 ▼
+                  |
+                  ▼
+           Move the Snake
+                  |
+                  ▼
           Check Wall Collision
-                 |
-           ┌─────┴─────┐
-           │           │
-          YES          NO
-           │           │
-           ▼           ▼
-       GAME OVER   Check Food Collision
-                       |
-                 ┌─────┴─────┐
-                 │           │
-                YES          NO
-                 │           │
-                 ▼           ▼
-           Increase Score  Remove Tail
-           Grow Snake
-           Generate Food
-                 |
-                 ▼
-          Check Self-Collision
-                 |
-                 ▼
-           Update Game Screen
-                 |
-                 ▼
-            Continue Loop
+                  |
+             ┌────┴────┐
+             │         │
+            YES        NO
+             │         │
+             ▼         ▼
+         GAME OVER  Check Food Collision
+                         |
+                    ┌────┴────┐
+                    │         │
+                   YES        NO
+                    │         │
+                    ▼         ▼
+              Increase Score  Remove Tail
+              Grow Snake
+              Generate Food
+                    |
+                    ▼
+           Check Self-Collision
+                    |
+                    ▼
+            Update Game Screen
+                    |
+                    ▼
+              Continue Loop
 ```
 
 ## 🛠️ Technologies Used
 
 ### Programming Language
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)"/>
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 ### Library
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Pygame-00A86B?style=flat-square](https://img.shields.io/badge/Pygame-00A86B?style=flat-square)"/>
-\</p>
+![Pygame](https://img.shields.io/badge/Pygame-00A86B?style=flat-square)
 
 ### Development Environment
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=flat-square\&logo=visualstudiocode\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Terminal-Command_Line-000000?style=flat-square&logo=windows-terminal&logoColor=white](https://img.shields.io/badge/Terminal-Command_Line-000000?style=flat-square\&logo=windows-terminal\&logoColor=white)"/>
-\</p>
+![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Terminal](https://img.shields.io/badge/Terminal-Command_Line-000000?style=flat-square&logo=windows-terminal&logoColor=white)
 
 ### Python Concepts Applied
 
@@ -260,7 +248,7 @@ The main game loop continuously performs the following operations:
 Snake-Game/
 │
 ├── snake_game.py
-├──output.png 
+├── output.png
 ├── output2.png
 └── README.md
 ```
@@ -351,14 +339,27 @@ Through this project, I gained practical experience in:
 
 B.Tech – Artificial Intelligence & Data Science
 
-\<p>   \<a href="[https://github.com/abhinayakuchi-source](https://github.com/abhinayakuchi-source)">     \<img src="[https://img.shields.io/badge/GitHub-Explore_My_Projects-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore_My_Projects-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="[https://www.linkedin.com/in/abhinaya-kuchi/](https://www.linkedin.com/in/abhinaya-kuchi/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="[https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/](https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/abhinayakuchi-source">
+    <img src="https://img.shields.io/badge/GitHub-Explore_My_Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/abhinaya-kuchi/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
+</p>
 
 ## ⭐ Support
 
 If you like this project, consider giving the repository a ⭐ on GitHub!
 
-\<p align="center">
-&#x20; \<strong>🐍 Move • Collect • Grow • Survive!\</strong>
-&#x20; \<br/>
-&#x20; Built with Python and Pygame.
-\</p>
+<p align="center">
+  <strong>🐍 Move • Collect • Grow • Survive!</strong>
+  <br/>
+  Built with Python and Pygame.
+</p>
+```
+
+**Important:** Keep `output.png` and `output2.png` in the same folder as `README.md`. The badges will render as images, and the GitHub, LinkedIn, and Portfolio badges will work as clickable buttons.
