@@ -1,26 +1,25 @@
 # 🐍 Snake Game
+
 ### Classic Snake Game Using Python & Pygame
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pygame-Game_Development-00A86B?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Project-2D_Game-8E44AD?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Pygame-Game_Development-00A86B?style=for-the-badge](https://img.shields.io/badge/Pygame-Game_Development-00A86B?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Project-2D_Game-8E44AD?style=for-the-badge](https://img.shields.io/badge/Project-2D_Game-8E44AD?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-success?style=for-the-badge](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)"/>
+\</p>
 
-<p align="center">
-  <strong>Eat • Grow • Score • Survive</strong>
-</p>
+\<p align="center">
+&#x20; \<strong>Move • Collect • Grow • Survive\</strong>
+\</p>
 
-A classic Snake Game developed using Python and Pygame. Control the snake, collect food, increase your score, and avoid colliding with the walls or your own body. This project demonstrates fundamental Python programming concepts, game development logic, keyboard event handling, and graphical rendering.
-
----
+A classic Snake Game developed using Python and Pygame. Control the snake, collect food items, increase your score, and avoid colliding with the walls or your own body. This project demonstrates fundamental Python programming concepts, game development logic, keyboard event handling, and graphical rendering.
 
 ## 🎮 Project Overview
 
 The Snake Game is a 2D arcade-style game where the player controls a continuously moving snake inside a game window.
 
-The main objective is to collect the red food items appearing on the screen. Every time the snake eats food, its length increases and the player's score goes up.
+The main objective is to collect the red food items appearing randomly on the screen. Every time the snake collects food, its length increases and the player's score goes up.
 
 The game continues until the snake hits the screen boundary or collides with its own body.
 
@@ -31,7 +30,7 @@ This project was developed using **Python and Pygame**, a Python library for cre
 - 🐍 **Snake Movement:** Control the snake using keyboard arrow keys.
 - 🍎 **Food Collection:** Collect red food items appearing randomly on the screen.
 - 📈 **Score Tracking:** Earn one point for every food item collected.
-- 📏 **Snake Growth:** The snake becomes longer after eating food.
+- 📏 **Snake Growth:** The snake becomes longer after collecting food.
 - 🚧 **Wall Collision Detection:** The game ends when the snake hits the screen boundary.
 - 💥 **Self-Collision Detection:** The game ends when the snake runs into its own body.
 - 🎮 **Real-Time Gameplay:** Smooth, continuous movement using the Pygame game loop.
@@ -41,54 +40,37 @@ This project was developed using **Python and Pygame**, a Python library for cre
 
 The game window includes:
 
-| Game Element | Description |
-|---|---|
-| 🟩 Green Snake | Player-controlled character |
-| 🟥 Red Food | Collectible item |
-| ⬛ Black Background | Main game area |
-| ⬜ White Text | Displays the current score |
+| Game Element       | Description                 |
+| ------------------ | --------------------------- |
+| 🟩 Green Snake     | Player-controlled character |
+| 🟥 Red Food        | Collectible item            |
+| ⬛ Black Background | Main game area              |
+| ⬜ White Text       | Displays the current score  |
 
 ### Gameplay Screenshots
 
-Add your actual screenshots from VS Code after running the game.
-
-**1. Initial Game Screen**
-
-![Snake Game Initial Screen](screenshots/game-start.png)
-
-**2. Snake Eating Food**
-
-![Snake Eating Food](screenshots/snake-eating-food.png)
-
-**3. Snake Growing and Score Increasing**
-
-![Snake Game Score](screenshots/snake-score.png)
-
-> Create a folder named `screenshots` in your project and add your gameplay screenshots using the filenames above. Replace these image paths if your filenames are different.
 
 ## 🕹️ Game Controls
 
-| Keyboard Key | Action |
-|---|---|
-| ⬆️ Up Arrow | Move the snake upward |
-| ⬇️ Down Arrow | Move the snake downward |
-| ⬅️ Left Arrow | Move the snake left |
-| ➡️ Right Arrow | Move the snake right |
- 
-**Objective:** Eat as much food as possible, increase your score, and avoid collisions.
+| Keyboard Key   | Action                  |
+| -------------- | ----------------------- |
+| ⬆️ Up Arrow    | Move the snake upward   |
+| ⬇️ Down Arrow  | Move the snake downward |
+| ⬅️ Left Arrow  | Move the snake left     |
+| ➡️ Right Arrow | Move the snake right    |
+
+**Objective:** Collect as much food as possible, increase your score, and avoid collisions.
 
 ## ⚙️ Game Configuration
 
-The game uses the following configuration:
-
-| Parameter | Value | Description |
-|---|---:|---|
-| Screen Width | 800 pixels | Game window width |
-| Screen Height | 600 pixels | Game window height |
-| Block Size | 20 pixels | Size of each snake segment and food item |
-| Snake Speed | 10 FPS | Game loop frame rate |
-| Initial Snake Length | 3 blocks | Starting snake size |
-| Initial Score | 0 | Starting player score |
+| Parameter            |      Value | Description                              |
+| -------------------- | ---------: | ---------------------------------------- |
+| Screen Width         | 800 pixels | Game window width                        |
+| Screen Height        | 600 pixels | Game window height                       |
+| Block Size           |  20 pixels | Size of each snake segment and food item |
+| Snake Speed          |     10 FPS | Game loop frame rate                     |
+| Initial Snake Length |   3 blocks | Starting snake size                      |
+| Initial Score        |          0 | Starting player score                    |
 
 ## 🧠 Game Logic & Implementation
 
@@ -242,22 +224,22 @@ The main game loop continuously performs the following operations:
 
 ### Programming Language
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)"/>
+\</p>
 
 ### Library
 
-<p>
-  <img src="https://img.shields.io/badge/Pygame-00A86B?style=flat-square"/>
-</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Pygame-00A86B?style=flat-square](https://img.shields.io/badge/Pygame-00A86B?style=flat-square)"/>
+\</p>
 
 ### Development Environment
 
-<p>
-  <img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Terminal-Command_Line-000000?style=flat-square&logo=windows-terminal&logoColor=white"/>
-</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=flat-square\&logo=visualstudiocode\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Terminal-Command_Line-000000?style=flat-square&logo=windows-terminal&logoColor=white](https://img.shields.io/badge/Terminal-Command_Line-000000?style=flat-square\&logo=windows-terminal\&logoColor=white)"/>
+\</p>
 
 ### Python Concepts Applied
 
@@ -278,12 +260,8 @@ The main game loop continuously performs the following operations:
 Snake-Game/
 │
 ├── snake_game.py
-│
-├── screenshots/
-│   ├── game-start.png
-│   ├── snake-eating-food.png
-│   └── snake-score.png
-│
+├──output.png 
+├── output2.png
 └── README.md
 ```
 
@@ -334,7 +312,7 @@ When the program runs successfully:
 2. A green snake appears in the center of the screen.
 3. A red food item appears at a random grid position.
 4. The snake moves continuously in its current direction.
-5. When the snake eats food, its body grows and the score increases.
+5. When the snake collects food, its body grows and the score increases.
 6. The game ends if the snake hits a wall or its own body.
 
 ## 🔮 Future Enhancements
@@ -373,24 +351,14 @@ Through this project, I gained practical experience in:
 
 B.Tech – Artificial Intelligence & Data Science
 
-<p>
-  <a href="https://github.com/abhinayakuchi-source">
-    <img src="https://img.shields.io/badge/GitHub-Explore_My_Projects-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/abhinaya-kuchi/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-  </a>
-</p>
+\<p>   \<a href="[https://github.com/abhinayakuchi-source](https://github.com/abhinayakuchi-source)">     \<img src="[https://img.shields.io/badge/GitHub-Explore_My_Projects-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore_My_Projects-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="[https://www.linkedin.com/in/abhinaya-kuchi/](https://www.linkedin.com/in/abhinaya-kuchi/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="[https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/](https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>   \</a> \</p>
 
 ## ⭐ Support
 
 If you like this project, consider giving the repository a ⭐ on GitHub!
 
-<p align="center">
-  <strong>🐍 Eat • Grow • Score • Survive!</strong>
-  <br/>
-  Built with Python and Pygame.
-</p>
+\<p align="center">
+&#x20; \<strong>🐍 Move • Collect • Grow • Survive!\</strong>
+&#x20; \<br/>
+&#x20; Built with Python and Pygame.
+\</p>
