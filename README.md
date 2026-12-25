@@ -1,4 +1,3 @@
-```markdown
 # 🐍 Snake Game
 
 ### Classic Snake Game Using Python & Pygame
@@ -360,6 +359,3 @@ If you like this project, consider giving the repository a ⭐ on GitHub!
   <br/>
   Built with Python and Pygame.
 </p>
-```
-
-**Important:** Keep `output.png` and `output2.png` in the same folder as `README.md`. The badges will render as images, and the GitHub, LinkedIn, and Portfolio badges will work as clickable buttons.
